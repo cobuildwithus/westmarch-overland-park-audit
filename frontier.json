@@ -1,0 +1,12 @@
+{
+  "slug": "overland-park-audit",
+  "nodeId": "overland-park-audit",
+  "title": "Overland Park spending audit",
+  "shortLabel": "Overland Park audit",
+  "question": "Where does Overland Park's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-overland-park-audit",
+  "benchmarkToolsSha": null
+}
